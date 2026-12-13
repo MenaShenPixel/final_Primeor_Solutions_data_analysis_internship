@@ -241,6 +241,6 @@ The full discussion and recommendations are in [`05_Report/Business_Insights_Rep
 Data Analyst Intern, Primeor Solutions
 
 - LinkedIn: https://www.linkedin.com/in/mena-shenouda020/
-- GitHub: https://github.com/MenaShenPixel/Primeor_Solutions_data_analysis_internship-
+- GitHub: https://github.com/MenaShenPixel/final_Primeor_Solutions_data_analysis_internship
 
 `#PrimeorSolutions` `#PrimeorDataAnalytics` `#PrimeorInternship`
